@@ -12,9 +12,9 @@
   "dependencies": {
     "@astrojs/check": "^0.9.3",
     "@astrojs/react": "^3.6.2",
-    "@aws-amplify/ui-react": "^6.5.1",
+    "@aws-amplify/ui-react": "^6.15.4",
     "astro": "^4.16.19",
-    "aws-amplify": "^6.6.3",
+    "aws-amplify": "^6.17.0",
     "lucide-react": "^0.446.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -23,7 +23,7 @@
     "rehype-raw": "^7.0.0",
     "remark-gfm": "^4.0.0",
     "typescript": "^5.6.2",
-    "uuid": "^10.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@astrojs/tailwind": "^5.1.1",
